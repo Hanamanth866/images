@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+            margin-top: 200px;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            color: #020202;
+            border-bottom: 2px solid #17a2b8;
+            padding-bottom: 10px;
+        }
+
+        .card ul, .card ol {
+            margin-left: 20px;
+        }
+
+        .card li {
+            margin-bottom: 10px;
+        }
+
+        .index-header{
+            border: 1px solid #ddd;
+              background: #020202;
+            color: white;
+            
+            padding: 0px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        #header {
+            background: #020202;
+            color: white;
+            
+            padding: 0px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        #header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        #header p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            display: block;
+        }
+
+        #header nav a {
+            color: #17a2b8;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+
+        }
+
+        #header nav a:hover {
+            text-decoration: underline;
+            color: #20c997;
+        }
+
+    </style>
+</head>
+<body>
+    <!--main-->
+    <header class="index-header">
+        <h1>Hanamanth Basappa Katapur</h1>
+        <h4>AWS and DevOps Engineer </h4>
+        <nav>
+            <label for="menu">Menu</label>
+            <select name="menu" id="menu">
+                <option value="HOME" href="index.html">HOME</option>
+                <option value="SUMMARY">SUMMARY</option>
+                <option value="HOME">SKILL</option>
+                <option value="HOME">EXPERENCE</option>
+                <option value="HOME">PROJECTS</option>
+                <option value="HOME">CERTIFICATIONS</option>
+            </select>
+            <a href="index.html">HOME</a>
+            <a href="#welcome">SUMMARY</a>
+            <a href="#skill">SKILL</a>
+            <a href="#EXPERENCE">EXPERENCE</a>
+            <a href="#PROJECTS">PROJECTS</a>
+            <a href="#certificate">CERTIFICATIONS</a>
+        </nav>
+    </header>s
+
+    <div id="welcome" class="card">
+        <h2>PROFESSIONAL SUMMARY</h2>
+        <p>
+         Certified Cloud and DevOps Engineer with hands on experience in cloud designing and implementing CI/CD pipeline, Container orchestration with Docker and kubernetes and cloud infrastructure automation using Terraform and Infrastructure as code (IaC), skilled in managing scalable environment on AWS including (vpc, EC2, S3, EBS, RDS, Route53 Cloud Watch), monitoring performance with Prometheus and Grafana, Seeking an entry-level Cloud/DevOps Engineer Role to leverage technical skills in building, scalable, secure and automated cloud solution.
+        </p>
+    
+
+    </div>
+    <div id="skill" class="card">
+      <h2>TECHNICAL SKILL</h2>
+        <p>
+            <ul>
+              <li><b>Cloud Platforms:</b> AWS EC2, IAM, S3, VPC, RDS, Cloud watch, EBS, Cloudfront, ELB, EKS, AWS Backup & Recovery Route 53</li>
+             <li><b>Containerization & Orchestration:</b> Docker, kubernetes</li>
+             <li><b>CI/CD Tools:</b> Jenkins, Git & GitHub, AWS Code Pipeline</li>
+             <li><b>Infrastructure as code:</b> Terraform</li>
+             <li><b>Monitoring & Logging:</b> cloud watch, Prometheus, Grafana</li>
+             <li><b>Scripting Language:</b> Shell scripting, Bash scripting</li>
+             <li><b>Version Control:</b> Git, GitHub</li>
+             <li><b>Operating System:</b> Linux, Ubuntu</li>
+             <li><b>Security:</b> IAM Policies, backup strategy, Cloud Trail logging</li>
+            </ul>
+        </p>
+    </div>
+    <div id="EXPERENCE" class="card">
+       <h2>HANDS ON EXPERENCE</h2>
+        <p>
+            <ul>
+             <li>Assisted in managing CI/CD pipelines using <b>Jenkins</b> integrated with <b>Git/GitHub</b>, for automate the deployments Which help in improved release speed and reduced manual intervention.</li>
+             <li>Containerized applications using <b>Docker and orchestrated</b> them using <b>Kubernetes (EKS)</b>.</li>
+             <li>Provisioned infrastructure as Code using <b>Terraform and automated</b> routine tasks with <b>Shell and Bash scripts</b>.</li>
+             <li>Designed and deployed secure VPC architectures in AWS using private and public subnets, Implement security groups and network ACLs to control inbound and outbound traffic.</li>
+             <li>Implement IAM a best practice by creating users, groups, roles, and custom polices. Enabling MFA and least privilege access.</li>
+             <li>Actively worked, managed and improved various AWS services like EC2,s3,VPC,Cloud front ,IAM ,Route53, Cloud Watch, Cloud Trail, RDS , including AWS Backup, Load Balancer, and Auto Scaling.</li>
+             <li>Configured Elastic Load Balancer to distribute traffic to multiple EC2 instances.</li>
+             <li>Implemented Auto Scaling to dynamically adjust capacity based on CPU utilization.</li>
+             <li>Creating and structuring alarms in Cloud Watch service for monitoring the server's performances, CPU utilization, disk usage etc. to take recommended action for better performance.</li>
+             <li>Good Experiences in AWS backup service ( Backup and Restoration ).</li>
+             <li>Monitored infrastructure performance with Cloud Watch, Prometheus, and Grafana, creating custom Dashboards and alerts.</li>
+             <li>Configuring topics for email and SMS in AWS Simple Notification Services (SNS).</li>
+            </ul>
+        </p>
+    </div>
+    <div id="MICRODEGREE" class="card">
+       <h2>WORK EXPERENCE MICRODEGREE</h2>
+        <h3>AWS and DevOps Inten</h3>
+        <p>
+            <ul>
+              <li><b>Deploy a static website using S3 & Cloud Front:</b> Host a static website using S3 enable caching with cloud front, Configure bucket policies, and apply versioning.</li>
+              <li><b>VPC with public & private subnets +EC2 setup:</b> Creating a custom VPC, configure subnets, IGW ,route tables, Security groups, and launch EC2 instance in public and private subnets.</li>
+              <li><b>Monitoring Infrastructure with cloudwatch and SNS Alert:</b> Set up cloudwatch metrics, create dashboard and Configure SNS for email alerts.</li>
+              <li><b>Create IAM policies and Roles for Team Access:</b> Implement IAM best practices by creating users, groups, roles and custom policies. Enable MFA and least privilege access.</li>
+            </ul>
+        </p>
+    </div>
+    <div id="PROJECTS" class="card">
+        <h2>PROJECTS</h2>
+       <p>
+            <ol type="2">
+               <li><b>Automated CI/CD pipeline for a WEB Application</b></li>
+            </ol>
+            <ul>
+              <li>Developed and automated a CI/CD pipeline using Jenkins pipeline script (Jenkins file),Docker and Tomcat server to deploy a Web application.</li>
+              <li>Infrastructure Provisioning: Manual creation of a AWS EC2 instance using AWS Cloud service and customized Security groups.</li>
+              <li>Jenkins Setup: Installed and configured Jenkins on AWS Linux with plugins for Docker, GitHub for source code Maven and Tomcat server workflow for continuous integration and delivery.</li>
+              <li>Containerization: Developed and containerized a Java based web application using Docker for consistent testing deploy them on Tomcat server to expose application externally. Completed CI/CD Project on GitHub.</li>
+            </ul>
+            <ol >
+              <li ><b>Automated CI/CD pipeline for Static Web Deployment using Nginx</b></li>
+            </ol>
+            <ul>
+              <li>Developed and automated a CI/CD pipeline using Terraform, Jenkins, Docker, Kubernetes, to deploy a static Web application.</li>
+              <li>Infrastructure Provisioning: Automated creation of AWS EC2 instances using Terraform with user data scripts and custom security group.</li>
+              <li>Jenkins Setup: Installed and configured Jenkins on AWS Linux with plugins for Docker, Kubernetes, for seamless pipe line execution.</li>
+              <li>Containerization: Leveraged Docker for consistence testing and deployment; deployed containerized application ascross environment using kubernetes. Completed CI/CD Project on GitHub.</li>
+            </ul>
+        </p>
+    </div>
+    <div id="education" class="card">
+       <h2>EDUCATION</h2>
+        <p>
+           <b>Bachelor’s of Science [BSc]</b> In Computer Science, Mathematics, Statistics<br>
+           <b>Rani Channamma University Belagavi</b>
+        </p>
+    </div>
+    <div id="certificate" class="card">
+       <h2>CERTIFICATIONS</h2>
+      <ul>
+           <li><b><u>AWS Certified Solutions Architect :</u></b> at Microdegree : Issued: August 2025</li>
+           <li><b><u>DevOps Engineer :</u></b> at Microdegree : Issued: August 2025</li>
+        </ul>
+   </div>
+
+   <footer id="footer" class="footer position-relative dark-background">
+        <div class="Container footer-top ">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <span style="font-size: 20px;font-weight: 500;">thak you</span>
+                </div>
+            </div>
+        </div>
+   </footer>
+
+</body>
+</html>

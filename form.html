@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <style>
+        form{
+            border:2px solid black;
+            width:400px;
+            margin:auto;
+            padding:20px;
+            background-color:lightgrey;
+        }
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #333;
+    }
+    input[type="radio"],
+    input[type="checkbox"] {
+        margin-right: 8px;
+        cursor: pointer;
+    }
+    input[type="submit"],
+    button[type="reset"] {
+        margin-top: 20px;
+        padding: 10px 20px;
+        margin-right: 10px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    input[type="submit"]:hover,
+    button[type="reset"]:hover {
+        background-color: #45a049;
+    }
+    hr {
+        margin: 20px 0;
+    }
+    </style>
+</head>
+<body>
+    <form>
+                      <!--Ratio-->
+        <label for="quation1">1.What does CPU stand for?</label><br>
+        <input type="radio" name="quation1" id="quation1">Central Program Unit
+        <input type="radio" name="quation1" id="quation1" value="Central Processing Unit" >Central Processing Unit
+        <input type="radio" name="quation1" id="quation1">Computer Personal Unit
+        <input type="radio" name="quation1" id="quation1">Control Processing Unit  <br>
+
+
+        <label for="quation2">2.Which device is used to input text into a computer</label><br>
+        <input type="radio" name="quation" id="quation2">Monitor
+        <input type="radio" name="quation" id="quation2" >Printer
+        <input type="radio" name="quation" id="quation2" value="Keyboard">Keyboard
+        <input type="radio" name="quation" id="quation2">Speaker<br>
+
+         <label for="quation3">3.Which of the following is an output device?</label><br>
+        <input type="radio" name="quation3" id="quation">Mouse
+        <input type="radio" name="quation3" id="quation3" >Keyboard
+        <input type="radio" name="quation3" id="quation3">Scanner
+        <input type="radio" name="quation3" id="quation3">Monitor<br>
+
+        <label for="quation4">4.What is the brain of the computer?</label><br>
+        <input type="radio" name="quation4" id="quation4">RAM
+        <input type="radio" name="quation4" id="quation4" >Hard Disk
+        <input type="radio" name="quation4" id="quation4">CPU
+        <input type="radio" name="quation4" id="quation4">Monitor<br>
+
+        <label for="quation5">5.Which memory is temporary?</label><br>
+        <input type="radio" name="quation5" id="quation5">ROM
+        <input type="radio" name="quation5" id="quation5" >Hard Disk
+        <input type="radio" name="quation5" id="quation5">RAM
+        <input type="radio" name="quation5" id="quation5">Pen Drive<br>
+
+        <label for="quation6">6.What does RAM stand for?</label><br>
+        <input type="radio" name="quation6" id="quation6">Read Access Memory
+        <input type="radio" name="quation6" id="quation6" >Random Access Memory
+        <input type="radio" name="quation6" id="quation6">Rapid Action Memory
+        <input type="radio" name="quation6" id="quation6">Run Access Memory<br>
+
+        <label for="quation7">7.Which one is an operating system?</label><br>
+        <input type="radio" name="quation7" id="quation7">MS Word
+        <input type="radio" name="quation7" id="quation7" >Google Chrome
+        <input type="radio" name="quation7" id="quation7">Google Chrome
+        <input type="radio" name="quation7" id="quation7">Paint<br>
+                     <!--checkbox-->
+
+       <br><hr> <h3>Choose Your Courses</h3>
+        <input type="checkbox" name="Courses" value="Basic Computer" id="Courses">Basic Computer <br>
+        <input type="checkbox" name="Courses" value="DTP" id="Courses">DTP <br>
+        <input type="checkbox" name="Courses" value="Tally" id="Courses">Tally<br>
+        <input type="checkbox" name="Courses" value="Package" id="Courses">Package <br>
+        <input type="submit" value="Submit"> 
+        <button type="reset" value="reset">Reset</button>
+    </form>
+</body>
+</html>
